@@ -140,17 +140,62 @@ displayTransactions();
 }
 function displayTransactions() {
   const list = document.getElementById("transactionList");
-
   if (!list) return;
 
   const payments = JSON.parse(
     localStorage.getItem("demoPayments") || "[]"
   );
 
+  list.innerHTML = "";
+
   if (payments.length === 0) {
-    list.innerHTML = "<p>No transactions yet.</p>";
+    list.textContent = "No transactions yet.";
     return;
   }
+
+  payments.forEach(function(payment, index) {
+    const item = document.createElement("div");
+    item.className = "card";
+
+    const name = document.createElement("p");
+    name.textContent = "Customer: " + payment.name;
+
+    const amount = document.createElement("p");
+    amount.textContent = "Amount: " + payment.amount;
+
+    const method = document.createElement("p");
+    method.textContent = payment.method;
+
+    const date = document.createElement("p");
+    date.textContent = "Date: " + payment.date;
+
+    const deleteButton = document.createElement("button");
+    deleteButton.textContent = "Delete Transaction";
+    deleteButton.onclick = function() {
+      deleteTransaction(index);
+    };
+
+    item.append(name, amount, method, date, deleteButton);
+    list.appendChild(item);
+  });
+}
+
+function deleteTransaction(index) {
+  if (!confirm("Delete this demo transaction?")) return;
+
+  let payments = JSON.parse(
+    localStorage.getItem("demoPayments") || "[]"
+  );
+
+  payments.splice(index, 1);
+
+  localStorage.setItem("demoPayments", JSON.stringify(payments));
+
+  displayTransactions();
+
+  alert("Demo transaction deleted.");
+}
+
 
   list.innerHTML = "";
 
