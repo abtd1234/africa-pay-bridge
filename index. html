@@ -153,6 +153,48 @@
     <h2 class="am hidden">የኢትዮጵያ አየር መንገድ ክፍያዎች</h2>
   </section>
 
+<section id="currency" class="section hidden">
+
+  <h2 class="en">Currency Exchange</h2>
+  <h2 class="am hidden">የምንዛሬ ልውውጥ</h2>
+
+  <label>Amount / መጠን</label>
+  <input type="number" id="exchangeAmount"
+         placeholder="Enter amount" min="0">
+
+  <label>From / ከ</label>
+  <select id="fromCurrency">
+    <option value="ETB">ETB - Ethiopian Birr</option>
+    <option value="KES">KES - Kenyan Shilling</option>
+    <option value="NGN">NGN - Nigerian Naira</option>
+    <option value="GHS">GHS - Ghanaian Cedi</option>
+    <option value="USD">USD - US Dollar</option>
+    <option value="EUR">EUR - Euro</option>
+  </select>
+
+  <label>To / ወደ</label>
+  <select id="toCurrency">
+    <option value="USD">USD - US Dollar</option>
+    <option value="ETB">ETB - Ethiopian Birr</option>
+    <option value="KES">KES - Kenyan Shilling</option>
+    <option value="NGN">NGN - Nigerian Naira</option>
+    <option value="GHS">GHS - Ghanaian Cedi</option>
+    <option value="EUR">EUR - Euro</option>
+  </select>
+
+  <button onclick="convertCurrency()">
+    Convert / አስላ
+  </button>
+
+  <h3 id="exchangeResult">Result / ውጤት</h3>
+
+  <p>
+    Demo exchange rates only.
+    <br>
+    የሙከራ ምንዛሬ ዋጋዎች ብቻ ናቸው።
+  </p>
+
+</section>
 </main>
 
 <script src="app.js"></script>
