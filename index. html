@@ -11,44 +11,81 @@
 
 <header>
   <h1>AfricaPay Bridge</h1>
-  <p>Pan-African Digital Payment Network</p>
-  <button onclick="changeLanguage()">Amharic / English</button>
+  <p class="en">Pan-African Digital Payment Network</p>
+  <p class="am hidden">የአፍሪካ አቀፍ የዲጂታል ክፍያ መረብ</p>
+
+  <button onclick="changeLanguage()">
+    English / አማርኛ
+  </button>
 </header>
 
 <nav>
-  <button onclick="showSection('dashboard')">Dashboard</button>
-  <button onclick="showSection('payments')">Payments</button>
-  <button onclick="showSection('countries')">Countries</button>
-  <button onclick="showSection('airlines')">Airline Payments</button>
+  <button onclick="showSection('dashboard')">
+    <span class="en">Dashboard</span>
+    <span class="am hidden">ዋና ገጽ</span>
+  </button>
+
+  <button onclick="showSection('payments')">
+    <span class="en">Payments</span>
+    <span class="am hidden">ክፍያዎች</span>
+  </button>
+
+  <button onclick="showSection('countries')">
+    <span class="en">Countries</span>
+    <span class="am hidden">አገራት</span>
+  </button>
+
+  <button onclick="showSection('airlines')">
+    <span class="en">Airline Payments</span>
+    <span class="am hidden">የአየር መንገድ ክፍያ</span>
+  </button>
 </nav>
 
 <main>
+
   <section id="dashboard" class="section">
-    <h2>Welcome to AfricaPay Bridge</h2>
-    <p>Connecting African payment systems.</p>
+    <h2 class="en">Welcome to AfricaPay Bridge</h2>
+    <h2 class="am hidden">ወደ AfricaPay Bridge እንኳን በደህና መጡ</h2>
+
+    <p class="en">Connecting African payment systems.</p>
+    <p class="am hidden">የአፍሪካን የክፍያ ስርዓቶች ማገናኘት።</p>
+
     <div class="cards">
-      <div class="card">Digital Payments</div>
-      <div class="card">African Countries</div>
-      <div class="card">Airline Payments</div>
+      <div class="card">
+        <span class="en">Digital Payments</span>
+        <span class="am hidden">ዲጂታል ክፍያዎች</span>
+      </div>
+
+      <div class="card">
+        <span class="en">African Countries</span>
+        <span class="am hidden">የአፍሪካ አገራት</span>
+      </div>
+
+      <div class="card">
+        <span class="en">Airline Payments</span>
+        <span class="am hidden">የአየር መንገድ ክፍያ</span>
+      </div>
     </div>
   </section>
 
   <section id="payments" class="section hidden">
-    <h2>Payment Center</h2>
-    <p>Payment simulation will be added here.</p>
+    <h2 class="en">Payment Center</h2>
+    <h2 class="am hidden">የክፍያ ማዕከል</h2>
   </section>
 
   <section id="countries" class="section hidden">
-    <h2>African Countries</h2>
-    <p>Country integration will be added here.</p>
+    <h2 class="en">African Countries</h2>
+    <h2 class="am hidden">የአፍሪካ አገራት</h2>
   </section>
 
   <section id="airlines" class="section hidden">
-    <h2>Ethiopian Airlines Payments</h2>
-    <p>Airline payment simulation will be added here.</p>
+    <h2 class="en">Ethiopian Airlines Payments</h2>
+    <h2 class="am hidden">የኢትዮጵያ አየር መንገድ ክፍያዎች</h2>
   </section>
+
 </main>
 
 <script src="app.js"></script>
+
 </body>
 </html>
