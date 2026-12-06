@@ -148,13 +148,40 @@
 
 </section>
 
-  <section id="airlines" class="section hidden">
-    <h2 class="en">Ethiopian Airlines Payments</h2>
-    <h2 class="am hidden">የኢትዮጵያ አየር መንገድ ክፍያዎች</h2>
-<button onclick="showSection('currency')">
-  Currency Exchange / የምንዛሬ ልውውጥ
-</button>
-</section>
+<section id="airlines" class="section hidden">
+
+  <h2 class="en">Ethiopian Airlines Ticket Payment</h2>
+  <h2 class="am hidden">የኢትዮጵያ አየር መንገድ ትኬት ክፍያ</h2>
+
+  <label>Passenger Name / የተጓዥ ስም</label>
+  <input type="text" id="passengerName" placeholder="Full name">
+
+  <label>From / መነሻ</label>
+  <input type="text" id="flightFrom" placeholder="Departure city">
+
+  <label>To / መድረሻ</label>
+  <input type="text" id="flightTo" placeholder="Destination city">
+
+  <label>Ticket Amount (USD)</label>
+  <input type="number" id="ticketAmount" min="1" placeholder="Enter amount">
+
+  <label>Payment Method</label>
+  <select id="airlinePaymentMethod">
+    <option value="Bank">Bank Transfer</option>
+    <option value="Mobile">Mobile Money</option>
+    <option value="Card">Card Payment</option>
+    <option value="Wallet">Digital Wallet</option>
+  </select>
+
+  <button onclick="simulateAirlinePayment()">
+    Simulate Payment
+  </button>
+
+  <h3 id="airlinePaymentResult"></h3>
+
+  <p>Demo only. No real ticket or payment is issued.</p>
+
+</section>  
 
 <section id="currency" class="section hidden">
 
