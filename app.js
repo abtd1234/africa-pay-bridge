@@ -68,3 +68,27 @@ function convertCurrency() {
     amount.toFixed(2) + " " + from +
     " = " + converted.toFixed(2) + " " + to;
 }
+// DEMO ONLY: No real payment is processed.
+function simulateAirlinePayment() {
+  const name = document.getElementById("passengerName").value.trim();
+  const from = document.getElementById("flightFrom").value.trim();
+  const to = document.getElementById("flightTo").value.trim();
+  const amount = Number(document.getElementById("ticketAmount").value);
+  const method = document.getElementById("airlinePaymentMethod").value;
+  const result = document.getElementById("airlinePaymentResult");
+
+  if (!name || !from || !to || !Number.isFinite(amount) || amount <= 0) {
+    result.textContent = "Please complete all fields with a valid amount.";
+    return;
+  }
+
+  const reference = "APB-DEMO-" + Date.now().toString().slice(-8);
+
+  result.textContent =
+    "DEMO SUCCESS — no real payment was made. " +
+    "Passenger: " + name +
+    " | Route: " + from + " to " + to +
+    " | Amount: USD " + amount.toFixed(2) +
+    " | Method: " + method +
+    " | Reference: " + reference;
+}
