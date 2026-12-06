@@ -79,24 +79,37 @@
   <div class="cards">
 
     <div class="card">
-      <h3>🏦 Bank Transfer</h3>
-      <p class="en">Bank payment simulation</p>
-      <p class="am hidden">የባንክ ክፍያ ሙከራ</p>
-    </div>
+<div class="card" onclick="openPaymentForm('Bank Transfer')">
+  <h3>🏦 Bank Transfer</h3>
+  <p class="en">Bank payment simulation</p>
+  <p class="am hidden">የባንክ ክፍያ ሙከራ</p>
+</div>
 
-    <div class="card">
-      <h3>📱 Mobile Money</h3>
-      <p class="en">Mobile payment simulation</p>
-      <p class="am hidden">የሞባይል ገንዘብ ክፍያ ሙከራ</p>
-    </div>
+<div class="card" onclick="openPaymentForm('Mobile Money')">
+  <h3>📱 Mobile Money</h3>
+  <p class="en">Mobile payment simulation</p>
+  <p class="am hidden">የሞባይል ገንዘብ ክፍያ ሙከራ</p>
+</div>
 
-    <div class="card">
-      <h3>💳 Card Payment</h3>
-      <p class="en">Card payment simulation</p>
-      <p class="am hidden">የካርድ ክፍያ ሙከራ</p>
-    </div>
+<div class="card" onclick="openPaymentForm('Card Payment')">
+  <h3>💳 Card Payment</h3>
+  <p class="en">Card payment simulation</p>
+  <p class="am hidden">የካርድ ክፍያ ሙከራ</p>
+</div>
 
-    <div class="card">
+<div id="paymentForm" class="card hidden">
+  <h3>Payment Form / የክፍያ ፎርም</h3>
+  <p id="selectedMethod"></p>
+
+  <label>Customer Name / የደንበኛ ስም</label>
+  <input id="customerName" type="text" placeholder="Test Customer">
+
+  <label>Amount / የገንዘብ መጠን</label>
+  <input id="paymentAmount" type="number" min="1" placeholder="100">
+
+  <button onclick="savePayment()">Save Payment / ክፍያ መዝግብ</button>
+  <button onclick="closePaymentForm()">Close / ዝጋ</button>
+</div>
       <h3>🌍 Digital Wallet</h3>
       <p class="en">Digital wallet simulation</p>
       <p class="am hidden">ዲጂታል ዋሌት ሙከራ</p>
