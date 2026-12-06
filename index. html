@@ -151,7 +151,10 @@
   <section id="airlines" class="section hidden">
     <h2 class="en">Ethiopian Airlines Payments</h2>
     <h2 class="am hidden">የኢትዮጵያ አየር መንገድ ክፍያዎች</h2>
-  </section>
+<button onclick="showSection('currency')">
+  Currency Exchange / የምንዛሬ ልውውጥ
+</button>
+</section>
 
 <section id="currency" class="section hidden">
 
