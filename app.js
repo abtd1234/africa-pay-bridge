@@ -92,6 +92,13 @@ function simulateAirlinePayment() {
     " | Method: " + method +
     " | Reference: " + reference;
 }
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.getElementById("paymentForm");
+
+  if (form) {
+    form.classList.add("hidden");
+  }
+});
 // PAYMENT FORM
 function openPaymentForm(method) {
   document.getElementById("paymentForm").classList.remove("hidden");
