@@ -129,7 +129,8 @@ function savePayment() {
 
   let payments = JSON.parse(localStorage.getItem("demoPayments") || "[]");
   payments.push(payment);
-  localStorage.setItem("demoPayments", JSON.stringify(payments));
+ localStorage.setItem("demoPayments", JSON.stringify(payments));
+displayTransactions(); 
 
   alert("Demo payment saved successfully!");
 
@@ -137,3 +138,41 @@ function savePayment() {
   document.getElementById("paymentAmount").value = "";
   closePaymentForm();
 }
+function displayTransactions() {
+  const list = document.getElementById("transactionList");
+
+  if (!list) return;
+
+  const payments = JSON.parse(
+    localStorage.getItem("demoPayments") || "[]"
+  );
+
+  if (payments.length === 0) {
+    list.innerHTML = "<p>No transactions yet.</p>";
+    return;
+  }
+
+  list.innerHTML = "";
+
+  payments.forEach(function(payment) {
+    const item = document.createElement("div");
+    item.className = "card";
+
+    const name = document.createElement("p");
+    name.textContent = "Customer: " + payment.name;
+
+    const amount = document.createElement("p");
+    amount.textContent = "Amount: " + payment.amount;
+
+    const method = document.createElement("p");
+    method.textContent = payment.method;
+
+    const date = document.createElement("p");
+    date.textContent = "Date: " + payment.date;
+
+    item.append(name, amount, method, date);
+    list.appendChild(item);
+  });
+}
+
+document.addEventListener("DOMContentLoaded", displayTransactions);
