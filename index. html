@@ -68,10 +68,51 @@
     </div>
   </section>
 
-  <section id="payments" class="section hidden">
-    <h2 class="en">Payment Center</h2>
-    <h2 class="am hidden">የክፍያ ማዕከል</h2>
-  </section>
+<section id="payments" class="section hidden">
+
+  <h2 class="en">Payment Center</h2>
+  <h2 class="am hidden">የክፍያ ማዕከል</h2>
+
+  <p class="en">Choose a payment method.</p>
+  <p class="am hidden">የክፍያ ዘዴ ይምረጡ።</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>🏦 Bank Transfer</h3>
+      <p class="en">Bank payment simulation</p>
+      <p class="am hidden">የባንክ ክፍያ ሙከራ</p>
+    </div>
+
+    <div class="card">
+      <h3>📱 Mobile Money</h3>
+      <p class="en">Mobile payment simulation</p>
+      <p class="am hidden">የሞባይል ገንዘብ ክፍያ ሙከራ</p>
+    </div>
+
+    <div class="card">
+      <h3>💳 Card Payment</h3>
+      <p class="en">Card payment simulation</p>
+      <p class="am hidden">የካርድ ክፍያ ሙከራ</p>
+    </div>
+
+    <div class="card">
+      <h3>🌍 Digital Wallet</h3>
+      <p class="en">Digital wallet simulation</p>
+      <p class="am hidden">ዲጂታል ዋሌት ሙከራ</p>
+    </div>
+
+  </div>
+
+  <p class="en">
+    These are prototype payment methods, not live payment services.
+  </p>
+
+  <p class="am hidden">
+    እነዚህ የፕሮቶታይፕ የክፍያ ዘዴዎች ናቸው፤ እውነተኛ የገንዘብ ክፍያ አይፈጽሙም።
+  </p>
+
+</section>
 
 <section id="countries" class="section hidden">
 
