@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12345a">
+  <title>AfricaPay Bridge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>AfricaPay Bridge</h1>
+  <p>Pan-African Digital Payment Network</p>
+  <button onclick="changeLanguage()">Amharic / English</button>
+</header>
+
+<nav>
+  <button onclick="showSection('dashboard')">Dashboard</button>
+  <button onclick="showSection('payments')">Payments</button>
+  <button onclick="showSection('countries')">Countries</button>
+  <button onclick="showSection('airlines')">Airline Payments</button>
+</nav>
+
+<main>
+  <section id="dashboard" class="section">
+    <h2>Welcome to AfricaPay Bridge</h2>
+    <p>Connecting African payment systems.</p>
+    <div class="cards">
+      <div class="card">Digital Payments</div>
+      <div class="card">African Countries</div>
+      <div class="card">Airline Payments</div>
+    </div>
+  </section>
+
+  <section id="payments" class="section hidden">
+    <h2>Payment Center</h2>
+    <p>Payment simulation will be added here.</p>
+  </section>
+
+  <section id="countries" class="section hidden">
+    <h2>African Countries</h2>
+    <p>Country integration will be added here.</p>
+  </section>
+
+  <section id="airlines" class="section hidden">
+    <h2>Ethiopian Airlines Payments</h2>
+    <p>Airline payment simulation will be added here.</p>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
