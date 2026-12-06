@@ -92,3 +92,41 @@ function simulateAirlinePayment() {
     " | Method: " + method +
     " | Reference: " + reference;
 }
+// PAYMENT FORM
+function openPaymentForm(method) {
+  document.getElementById("paymentForm").classList.remove("hidden");
+  document.getElementById("selectedMethod").textContent =
+    "Selected Method: " + method;
+}
+
+function closePaymentForm() {
+  document.getElementById("paymentForm").classList.add("hidden");
+}
+
+function savePayment() {
+  const name = document.getElementById("customerName").value.trim();
+  const amount = Number(document.getElementById("paymentAmount").value);
+  const method = document.getElementById("selectedMethod").textContent;
+
+  if (!name || !Number.isFinite(amount) || amount <= 0) {
+    alert("Please enter a test name and a valid amount.");
+    return;
+  }
+
+  const payment = {
+    name: name,
+    amount: amount,
+    method: method,
+    date: new Date().toLocaleString()
+  };
+
+  let payments = JSON.parse(localStorage.getItem("demoPayments") || "[]");
+  payments.push(payment);
+  localStorage.setItem("demoPayments", JSON.stringify(payments));
+
+  alert("Demo payment saved successfully!");
+
+  document.getElementById("customerName").value = "";
+  document.getElementById("paymentAmount").value = "";
+  closePaymentForm();
+}
