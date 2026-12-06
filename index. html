@@ -73,10 +73,39 @@
     <h2 class="am hidden">የክፍያ ማዕከል</h2>
   </section>
 
-  <section id="countries" class="section hidden">
-    <h2 class="en">African Countries</h2>
-    <h2 class="am hidden">የአፍሪካ አገራት</h2>
-  </section>
+<section id="countries" class="section hidden">
+
+  <h2 class="en">African Countries</h2>
+  <h2 class="am hidden">የአፍሪካ አገራት</h2>
+
+  <p class="en">Select a country to view its payment options.</p>
+  <p class="am hidden">የክፍያ አማራጮችን ለማየት አገር ይምረጡ።</p>
+
+  <div class="cards">
+
+    <div class="card">🇪🇹 Ethiopia</div>
+    <div class="card">🇰🇪 Kenya</div>
+    <div class="card">🇺🇬 Uganda</div>
+    <div class="card">🇹🇿 Tanzania</div>
+    <div class="card">🇷🇼 Rwanda</div>
+    <div class="card">🇿🇦 South Africa</div>
+    <div class="card">🇳🇬 Nigeria</div>
+    <div class="card">🇬🇭 Ghana</div>
+    <div class="card">🇪🇬 Egypt</div>
+    <div class="card">🇲🇦 Morocco</div>
+    <div class="card">🇸🇳 Senegal</div>
+    <div class="card">🇨🇮 Côte d'Ivoire</div>
+    <div class="card">🇨🇲 Cameroon</div>
+    <div class="card">🇿🇲 Zambia</div>
+    <div class="card">🇧🇼 Botswana</div>
+    <div class="card">🇲🇿 Mozambique</div>
+
+  </div>
+
+  <p class="en">More African countries will be added.</p>
+  <p class="am hidden">ሌሎች የአፍሪካ አገራትም ይጨመራሉ።</p>
+
+</section>
 
   <section id="airlines" class="section hidden">
     <h2 class="en">Ethiopian Airlines Payments</h2>
